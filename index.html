@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Byudjet Kuzatuvchi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>💰 Byudjet Kuzatuvchi</h1>
+    
+    <div class="balance-box">
+      <h2>Balans</h2>
+      <p id="balance">0 so'm</p>
+    </div>
+
+    <div class="stats-box">
+      <div class="stat income-stat">
+        <h4>Umumiy Daromad</h4>
+        <p id="total-income">0 so'm</p>
+        <div class="progress-bar" id="income-bar"></div>
+      </div>
+      <div class="stat expense-stat">
+        <h4>Umumiy Xarajat</h4>
+        <p id="total-expense">0 so'm</p>
+        <div class="progress-bar" id="expense-bar"></div>
+      </div>
+    </div>
+
+    <div class="input-box">
+      <input type="text" id="description" placeholder="Tavsif">
+      <input type="number" id="amount" placeholder="Miqdor">
+      <select id="type">
+        <option value="income">Daromad</option>
+        <option value="expense">Xarajat</option>
+      </select>
+      <button id="addBtn">Qo‘shish</button>
+    </div>
+
+    <div class="transactions">
+      <h3>Tranzaksiyalar</h3>
+      <ul id="transaction-list"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
